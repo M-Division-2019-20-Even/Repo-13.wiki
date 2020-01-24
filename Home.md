@@ -1,14 +1,14 @@
 # PROBLEM DEFINITION
 ## Need Statement:
-An industry requires Dough/Clay ball making machine to diminish the labor involved in making balls of clay/dough and hence ensure low time consumption, along with lowering of capital investment. Hence the industrialist would like to switch to this part of modern technology and there is also a similar need from the department of modern horticulture for making clay balls.  
+An industry requires Seed  ball making machine to diminish the labor involved in making balls of clay consisting of seeds and hence ensure low time consumption, along with lowering of capital investment. Hence the industrialist would like to switch to this part of modern technology and there is also a similar need from the department of modern horticulture for making seed balls.  
 ## 1.1 Question and answer
 ***
 |Questions|Answer|Objective/Function/Constraint|
 |---------|------|-----------------------------|
 |1. Should the machine be automatic?|The machine should be semi-automatic|Objective|
-|2. Should the machine be fixed or portable?|The machine should be portable|objective|
+|2. Should the machine be fixed or portable?|The machine should be portable|Objective|
 |3. What must be the maximum weight of the machine?|The weight of the machine should not exceed 3 kg|Constraint|
-|4. How many balls of clay/dough should the machine make?|At least 3 balls per minute|Constraint|
+|4. How many balls of seed should the machine make?|At least 10 balls per minute|Constraint|
 |5. What should be the size of the ball made?|To the desired shape of user|Objective|
 |6. Should the machine be user-friendly?|Yes the machine has to be user-friendly |Objective|
 |7. What other features should the machine include?|Safety alert system and Notification when the operation is completed|Functions| 
@@ -37,7 +37,7 @@ An industry requires Dough/Clay ball making machine to diminish the labor involv
 |03|Machine has to be user-friendly |
 |04|Machine cost should be within budget|
 
-### Problem definition:- Design a semi-automatic dough/clay ball making machine, which is a portable involving the process of making the balls to the desired size also being cost-effective and user-friendly. 
+### Problem definition:- Design a semi-automatic seed ball making machine, which is a portable involving the process of making the balls to the desired size also being cost-effective and user-friendly. 
 
 
 ## 1.4 Identify Constraints
@@ -50,7 +50,7 @@ An industry requires Dough/Clay ball making machine to diminish the labor involv
 |03|Cost: The machine can cost around Rs.5000|
 |04|Durability: The machine should function for 2 hours continuously|
 
-### Problem definition:-Design a semi-automatic dough/clay ball making machine which involves the process of making the dough balls of the desired size, portable in nature, user-friendly,light-weighted with minimum dimensions and the cost of the machine to be within Rs 5000.
+### Problem definition:-Design a semi-automatic seed ball making machine which involves the process of making the dough balls of the desired size, portable in nature, user-friendly,light-weighted with minimum dimensions and the cost of the machine to be within Rs 5000.
 
 
 ## 1.5 Establish Functions
@@ -58,9 +58,9 @@ An industry requires Dough/Clay ball making machine to diminish the labor involv
 ***
 |S.No|Functions|
 |----|---------|
-|01|The balls of clay/dough should be of uniform size|
+|01|The balls of seed should be of uniform size|
 |02|Notify the user when the operation is completed|
 |03|Safety alert system|
 |04|Smooth functioning|
 
-### Problem definition:-Design a semi-automatic dough/clay ball making machine, which is portable, involving the process of making balls to the desired size also being cost-effective and user-friendly. The machine should be inclusive of features of a safety alert system, the notification indicating that the operation(making a fixed number of clay/dough balls)is completed and simultaneously ensure the smooth functioning of the machine.
+### Problem definition:-Design a semi-automatic seed ball making machine, which is portable, involving the process of making balls to the desired size also being cost-effective and user-friendly. The machine should be inclusive of features of a safety alert system, the notification indicating that the operation(making a fixed number seed balls)is completed and simultaneously ensure the smooth functioning of the machine.
