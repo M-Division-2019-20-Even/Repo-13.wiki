@@ -23,7 +23,7 @@ An industry requires Seed  ball making machine to diminish the labor involved in
 |1. Weight of the machine|It should be easy to transport|
 |2. Mode of operation|It should be semi-automatic|
 |3. Cost of the machine|Machine should be constructed with minimum budget|
-|4. No. of balls to be made|It should make at least 3 balls per minute|
+|4. No. of balls to be made|It should make at least 10 balls per minute|
 |5. The dimension of the machine|It should be of smaller dimensions|
 |6. Materials used to construct|materials should be light weighted and cost effective|
 
