@@ -49,14 +49,14 @@ An industry requires Seed  ball making machine to diminish the labor involved in
 |01|Weight: Machine should not exceed 3 kg|                |
 |02|Quantity: At least 10 balls per minute|
 |03|Cost: The machine can cost around Rs.5000|
-|04|Durability: The machine should function for 2 hours continuously|
+|04|Durability: The machine should function for 3 hours continuously|
 
 ### Problem definition:-Design a semi-automatic seed ball making machine which involves the process of making the clay balls of the desired size, portable in nature, user-friendly,light-weighted with minimum dimensions and the cost of the machine to be within Rs 5000.
 
 
 ## 1.5 Establish Functions
 ### A list of Design Functions
-***
+***``````
 |S.No|Functions|
 |----|---------|
 |01|The balls of seed should be of uniform size|
