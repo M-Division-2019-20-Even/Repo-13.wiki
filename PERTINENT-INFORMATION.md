@@ -7,8 +7,8 @@ We have mainly concentrated on You tube
 |1)||||https://www.youtube.com/watch?v=UeNxsire-u0|
 |2)||||https://www.youtube.com/watch?v=wDOl70IHPaM|
 |3)||||https://www.youtube.com/watch?v=dTz2R9aafh8|
-|4)|||||
-|5)|||||
-|6)|||||
+|4)||||https://www.youtube.com/watch?v=odgGg_K51gw|
+|5)||||https://www.youtube.com/watch?v=7iPGN65dDL8|
+|6)||||https://www.youtube.com/watch?v=a9A3LpJkllA|
 |7)|||||
 |8)|||||
