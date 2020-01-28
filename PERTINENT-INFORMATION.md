@@ -5,3 +5,5 @@ We have mainly concentrated on You tube
 |Sl no|Electrical Components|Mechanical Components|Mechanism and Working Principle Identified|Links|
 |-----|---------------------|---------------------|---------------------------------|-------------------|
 |1)|||||
+|1)|||||
+|1)|||||
