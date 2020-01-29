@@ -56,7 +56,7 @@ An industry requires Seed  ball making machine to diminish the labor involved in
 
 ## 1.5 Establish Functions
 ### A list of Design Functions
-***``````
+***
 |S.No|Functions|
 |----|---------|
 |01|The balls of seed should be of uniform size|
