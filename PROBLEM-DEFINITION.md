@@ -1,4 +1,4 @@
-# PROBLEM DEFINITION
+
 ## Need Statement:
 An industry requires Seed  ball making machine to diminish the labor involved in making balls of clay consisting of seeds and hence ensure low time consumption, along with lowering of capital investment. Hence the industrialist would like to switch to this part of modern technology and there is also a similar need from the department of modern horticulture for making seed balls.  
 ## 1.1 Question and answer
