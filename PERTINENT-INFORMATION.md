@@ -4,8 +4,7 @@ We have mainly concentrated on You tube
 
 |Sl no|Electrical Components|Mechanical Components|Mechanism and Working Principle Identified|Links|
 |-----|---------------------|---------------------|---------------------------------|-------------------|
-|1)|*DC motor
-    *LED indicators|||https://www.youtube.com/watch?v=UeNxsire-u0|
+|1)|DC motor|Belt drives|crushing between rollers|https://www.youtube.com/watch?v=UeNxsire-u0|
 |2)||||https://www.youtube.com/watch?v=wDOl70IHPaM|
 |3)||||https://www.youtube.com/watch?v=dTz2R9aafh8|
 |4)||||https://www.youtube.com/watch?v=odgGg_K51gw|
