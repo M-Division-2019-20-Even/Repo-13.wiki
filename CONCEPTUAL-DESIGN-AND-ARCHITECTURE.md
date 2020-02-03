@@ -26,11 +26,11 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 5|Design Idea 4|
 |---------------|---------|---------|---------|---------|---------|
-|Semi-Automatic|6|||||
-|Portability|5|||||
-|Cost|8|||||
-|Safety|4|||||
-|User Friendly|7|||||
+|Semi-Automatic|6|Datum||||
+|Portability|5|Datum||||
+|Cost|8|Datum||||
+|Safety|4|Datum||||
+|User Friendly|7|Datum||||
 |+ SCORE||||||
 |- SCORE||||||
 |TOTAL||||||
@@ -39,12 +39,29 @@
 |Concepts|Objectives|Given Score|Justification|
 |-----------|-----------------|--------|-----------------------------------|
 |Concept 1||||
-|||||
-|||||
-|||||
+||Semi-Automatic|0||
+||Portability|0||
+||Cost|0||
+||Safety|0||
+||User Friendly|0||
 |Concept 2||||
+||Semi-Automatic|||
+||Portability|||
+||Cost|||
+||Safety|||
+||User Friendly|||
 |Concept 3||||
+||Semi-Automatic|||
+||Portability|||
+||Cost|||
+||Safety|||
+||User Friendly|||
 |Concept 4||||
+||Semi-Automatic|||
+||Portability|||
+||Cost|||
+||Safety|||
+||User Friendly|||
 
 
 
