@@ -14,8 +14,6 @@
 ## 2.6 Concept Selection
 ### 2.6.1 Weightage to objective
 
-
-###Pugh Chart
 |Sl.no|Objectives|Weightages|
 |-----|-------------------|-----------|
 |1|Semi-Automatic|6|
