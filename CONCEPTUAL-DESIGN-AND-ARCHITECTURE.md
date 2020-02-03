@@ -15,7 +15,7 @@
 
 ![Morph table.1](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Morph%20table%201.jpeg?raw=true)
 
-
+ ![Morph table.2](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%202.jpeg?raw=true)
 
 
 
