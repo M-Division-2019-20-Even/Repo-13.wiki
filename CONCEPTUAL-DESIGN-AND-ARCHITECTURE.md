@@ -1,5 +1,5 @@
 # 2.1 Establishing  Functions
-|S.no|Functions|
+|Sl.no|Functions|
 |----|---------|
 |01|Sense the soil|
 |02|Store the soil and seeds|
@@ -11,12 +11,12 @@
 |08|Notify when the process is complete|
 |09|Power Backup|
 
-##Concept Selection
-###Weightage to objective
+## 2.6 Concept Selection
+### 2.6.1 Weightage to objective
 
 
 ###Pugh Chart
-|Sl No|Objectives|Weightages|
+|Sl.no|Objectives|Weightages|
 |-----|-------------------|-----------|
 |1|Semi-Automatic|6|
 |2|Portability|5|
