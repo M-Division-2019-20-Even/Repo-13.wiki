@@ -23,6 +23,8 @@
 |5|User Friendly|7|
 
 ###Pugh Chart
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 5|Design Idea 4|
+|---------------|---------|---------|---------|---------|---------|
 |||||||
 |||||||
 
