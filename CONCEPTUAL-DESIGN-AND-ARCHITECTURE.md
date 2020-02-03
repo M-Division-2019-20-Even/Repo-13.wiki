@@ -1,6 +1,6 @@
 # 2.1 Establishing  Functions
-|Sl.no|Functions|
-|----|---------|
+|S.no|Functions|
+|-----|---------|
 |01|Sense the soil|
 |02|Store the soil and seeds|
 |03|Mix the soil and seeds|
@@ -10,6 +10,7 @@
 |07|Dispensing the clay balls|
 |08|Notify when the process is complete|
 |09|Power Backup|
+
 
 ## 2.6 Concept Selection
 ### 2.6.1 Weightage to objective
@@ -22,7 +23,7 @@
 |4|Safety|4|
 |5|User Friendly|7|
 
-###Pugh Chart
+#Pugh Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 5|Design Idea 4|
 |---------------|---------|---------|---------|---------|---------|
