@@ -35,6 +35,17 @@
 |- SCORE||||||
 |TOTAL||||||
 
+### 2.6.3 Justification
+|Concepts|Objectives|Given Score|Justification|
+|-----------|-----------------|--------|-----------------------------------|
+|Concept 1||||
+|||||
+|||||
+|||||
+|Concept 2||||
+|Concept 3||||
+|Concept 4||||
+
 
 
 
