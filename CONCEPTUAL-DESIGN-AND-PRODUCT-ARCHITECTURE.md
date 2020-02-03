@@ -1,6 +1,6 @@
-# 2.1 Establishing  Functions
+## 2.1 Establishing  Functions
 |S.no|Functions|
-|-----|---------|
+|----|---------|
 |01|Sense the soil|
 |02|Store the soil and seeds|
 |03|Mix the soil and seeds|
@@ -11,13 +11,15 @@
 |08|Notify when the process is complete|
 |09|Power Backup|
 
+## 2.2 Function Tree
 ![Function tree](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/WhatsApp%20Image%202020-02-03%20at%2010.36.45%20PM.jpeg?raw=true)
 
+## 2.3 Establishing Means-Morphological Chart
 ![Morph table.1](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Morph%20table%201.jpeg?raw=true)
 
  ![Morph table.2](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%202.jpeg?raw=true)
 
-
+![Morph table.3](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%203.jpeg?raw=true)
 
 
 
@@ -26,13 +28,13 @@
 
 |Sl.no|Objectives|Weightages|
 |-----|-------------------|-----------|
-|1|Semi-Automatic|6|
-|2|Portability|5|
-|3|Cost|8|
-|4|Safety|4|
-|5|User Friendly|7|
+|01|Semi-Automatic     |6|
+|02|Portability        |5|
+|03|Cost               |8|
+|04|Safety             |4|
+|05|User Friendly      |7|
 
-#Pugh Chart
+### 2.6.3 Pugh Chart
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 5|Design Idea 4|
 |---------------|---------|---------|---------|---------|---------|
