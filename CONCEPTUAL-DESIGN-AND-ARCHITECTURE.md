@@ -23,10 +23,18 @@
 |5|User Friendly|7|
 
 ###Pugh Chart
+
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 5|Design Idea 4|
 |---------------|---------|---------|---------|---------|---------|
-|||||||
-|||||||
+|Semi-Automatic|6|||||
+|Portability|5|||||
+|Cost|8|||||
+|Safety|4|||||
+|User Friendly|7|||||
+|+ SCORE||||||
+|- SCORE||||||
+|TOTAL||||||
+
 
 
 
