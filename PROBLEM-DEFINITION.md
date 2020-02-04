@@ -64,4 +64,4 @@ An industry requires Seed  ball making machine to diminish the labor involved in
 |03|Safety alert system|
 |04|Smooth functioning|
 
-### Problem definition:-Design a semi-automatic seed ball making machine, which is portable, involving the process of making balls to the desired size also being cost-effective and user-friendly. The machine should be inclusive of features of a safety alert system, the notification indicating that the operation(making a fixed number seed balls)is completed and simultaneously ensure the smooth functioning of the machine.
+### Problem definition:-Design a semi-automatic seed ball making machine, which is portable, involving the process of making balls of optimum size also being cost-effective and user-friendly. The machine should be inclusive of features like the notification or indicating that the operation is completed and simultaneously ensure the smooth functioning of the machine and also the machine should run for at least 3 hrs and the weight of the machine should be minimum.
