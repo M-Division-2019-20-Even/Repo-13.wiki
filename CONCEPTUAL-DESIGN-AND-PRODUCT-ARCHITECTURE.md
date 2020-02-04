@@ -70,33 +70,26 @@
 |Concepts|Objectives|Given Score|Justification|
 |-----------|-----------------|--------|-----------------------------------|
 |Concept 1||||
+||Semi-Automatic|++||
+||Portability|+||
+||Cost|++||
+||Safety|+||
+||User Friendly|+||
+|Concept 2||||
 ||Semi-Automatic|0||
 ||Portability|0||
 ||Cost|0||
 ||Safety|0||
 ||User Friendly|0||
-|Concept 2||||
-||Semi-Automatic|||
-||Portability|||
-||Cost|||
-||Safety|||
-||User Friendly|||
 |Concept 3||||
-||Semi-Automatic|||
-||Portability|||
-||Cost|||
-||Safety|||
-||User Friendly|||
+||Semi-Automatic|++||
+||Portability|--||
+||Cost|--||
+||Safety|++||
+||User Friendly|+||
 |Concept 4||||
-||Semi-Automatic|||
-||Portability|||
-||Cost|||
-||Safety|||
-||User Friendly|||
-
-
-
-
-
-
-
+||Semi-Automatic|+||
+||Portability|++||
+||Cost|-||
+||Safety|+||
+||User Friendly|+||
