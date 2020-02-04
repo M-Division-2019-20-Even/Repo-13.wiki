@@ -57,14 +57,14 @@
 
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 5|Design Idea 4|
 |---------------|---------|---------|---------|---------|---------|
-|Semi-Automatic|6|Datum||||
-|Portability|5|Datum||||
-|Cost|8|Datum||||
-|Safety|4|Datum||||
-|User Friendly|7|Datum||||
-|+ SCORE||||||
-|- SCORE||||||
-|TOTAL||||||
+|Semi-Automatic|6|++|Datum|++|+|
+|Portability|5|+|Datum|--|++|
+|Cost|8|++|Datum|--|-|
+|Safety|4|+|Datum|++|+|
+|User Friendly|7|+|Datum|+|+|
+|+ SCORE||44|0|27|27|
+|- SCORE||0|0|-26|-8|
+|TOTAL||44|0|1|19|
 
 ### 2.6.3 Justification
 |Concepts|Objectives|Given Score|Justification|
