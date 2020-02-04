@@ -70,26 +70,26 @@
 |Concepts|Objectives|Given Score|Justification|
 |-----------|-----------------|--------|-----------------------------------|
 |Concept 1||||
-||Semi-Automatic|++||
-||Portability|+||
-||Cost|++||
-||Safety|+||
-||User Friendly|+||
+||Semi-Automatic|++|Most of the work is done by the machine compared to datum design|
+||Portability|+|When compared to the datum design it will have less weight|
+||Cost|++|as there is use of traditional (Archimedes screw) and simple design it makes it cost effective|
+||Safety|+|The design is so simple there is no use of heavy parts so there is safety|
+||User Friendly|+|compared to the datum design this user friendly and very effective and easy to use|
 |Concept 2||||
-||Semi-Automatic|0||
-||Portability|0||
-||Cost|0||
-||Safety|0||
-||User Friendly|0||
+||Semi-Automatic|0|-|
+||Portability|0|-|
+||Cost|0|-|
+||Safety|0|-|
+||User Friendly|0|-|
 |Concept 3||||
-||Semi-Automatic|++||
-||Portability|--||
-||Cost|--||
-||Safety|++||
-||User Friendly|+||
+||Semi-Automatic|++|This fully automatic design there is no involvement of the user|
+||Portability|--|The machine is very heavy as there are many parts used|
+||Cost|--|As we use many parts so the cost of production will also increase|
+||Safety|++|As this machine is totally automatic there is no human contact|
+||User Friendly|+|As the above point it is fully automatic you will have to just put the ingredients and wait for the process to complete and collect the seeds|
 |Concept 4||||
-||Semi-Automatic|+||
-||Portability|++||
-||Cost|-||
-||Safety|+||
-||User Friendly|+||
+||Semi-Automatic|+|Compared to the datum design there is no much involvement of the user|
+||Portability|++The machine in the desig will be very light weight compared to other 4 designs|
+||Cost|-|As the machine is very compact we will need small size and durable materials so the cost will also increase|
+||Safety|+|as the is only two openings one to put the ingredients and other to collect the product there is no exposure any threat to the user|
+||User Friendly|+|As compared to the datum design it is fully automatic you will have to just put the ingredients and wait for the process to complete and collect the seeds|
