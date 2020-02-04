@@ -13,14 +13,15 @@
 
 ## 2.2 Function Tree
 ![Function tree](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/WhatsApp%20Image%202020-02-03%20at%2010.36.45%20PM.jpeg?raw=true)
-
-## 2.3 Establishing Means-Morphological Chart
+## 2.3 Function clustering
+![Function cluster](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Function_cluster.png?raw=true)
+## 2.4 Establishing Means-Morphological Chart
 ![Morph table.1](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Morph%20table%201.jpeg?raw=true)
 
  ![Morph table.2](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%202.jpeg?raw=true)
 
 ![Morph table.3](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%203.jpeg?raw=true)
-## 2.3 Function clustering
+
 
 
 
