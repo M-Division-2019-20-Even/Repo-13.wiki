@@ -89,7 +89,7 @@
 ||User Friendly|+|As the above point it is fully automatic you will have to just put the ingredients and wait for the process to complete and collect the seeds|
 |Concept 4||||
 ||Semi-Automatic|+|Compared to the datum design there is no much involvement of the user|
-||Portability|++The machine in the desig will be very light weight compared to other 4 designs|
+||Portability|++|The machine in the design will be very light weight compared to other 4 designs|
 ||Cost|-|As the machine is very compact we will need small size and durable materials so the cost will also increase|
 ||Safety|+|as the is only two openings one to put the ingredients and other to collect the product there is no exposure any threat to the user|
 ||User Friendly|+|As compared to the datum design it is fully automatic you will have to just put the ingredients and wait for the process to complete and collect the seeds|
