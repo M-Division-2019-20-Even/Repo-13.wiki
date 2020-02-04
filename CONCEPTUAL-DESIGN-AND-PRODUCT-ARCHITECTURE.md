@@ -9,7 +9,7 @@
 |06|Collect the clay balls|
 |07|Dispensing the clay balls|
 |08|Notify when the process is complete|
-|09|Power Backup|
+|09|Power backup|
 
 ## 2.2 Function Tree
 ![Function tree](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/WhatsApp%20Image%202020-02-03%20at%2010.36.45%20PM.jpeg?raw=true)
