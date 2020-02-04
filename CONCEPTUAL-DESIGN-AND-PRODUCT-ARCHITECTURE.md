@@ -20,10 +20,13 @@
  ![Morph table.2](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%202.jpeg?raw=true)
 
 ![Morph table.3](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/morph%20table%203.jpeg?raw=true)
+## 2.3 Function clustering
+
 
 
 
 ## 2.6 Concept Selection
+
 ### 2.6.1 Weightage to objective
 
 |Sl.no|Objectives|Weightages|
