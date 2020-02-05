@@ -11,8 +11,7 @@ An industry requires Seed  ball making machine to diminish the labor involved in
 |4. How many balls of seed should the machine make?|At least 10 balls per minute|Constraint|
 |5. What should be the size of the ball made?|To the desired shape of user|Objective|
 |6. Should the machine be user-friendly?|Yes the machine has to be user-friendly |Objective|
-|7. What other features should the machine include?|Safety alert system and Notification when the operation is 
-                     completed|Functions| 
+|7. What other features should the machine include?|Safety alert system and Notification when the operation is completed|Functions| 
 |8. How much the machine can cost?| The machine can cost around Rs.5000|Constraint|
 |9. What should be the dimensions of the machine?|The dimensions will be minimum|Objective|
 
@@ -59,9 +58,13 @@ An industry requires Seed  ball making machine to diminish the labor involved in
 ***
 |S.No|Functions|
 |----|---------|
-|01|The balls of seed should be of uniform size|
-|02|Notify the user when the operation is completed|
-|03|Safety alert system|
-|04|Smooth functioning|
+|01|Sensing the soil and seeds|
+|02|Storing of the soil|
+|03|Pushing clay and soil |
+|04|Rolling the seed balls|
+|05|collecting the seed balls|
+|06|Notify when process is complete|
+|07|Safety alert system|
+|08|Smooth functioning|
 
 ### Problem definition:-Design a semi-automatic seed ball making machine, which is portable, involving the process of making balls of optimum size also being cost-effective and user-friendly. The machine should be inclusive of features like the notification or indicating that the operation is completed and simultaneously ensure the smooth functioning of the machine and also the machine should run for at least 3 hrs and the weight of the machine should be minimum.
