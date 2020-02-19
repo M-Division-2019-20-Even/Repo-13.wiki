@@ -17,7 +17,7 @@
 ### FLOW CHART / SIMULINK MODEL
 
 ***
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/fc%20-%201.png)
 ***
 # SUBSYSTEM 2
 ## DRUM
