@@ -1,23 +1,63 @@
 # SUBSYSTEM 1
 ## HOPPER
-### FLOW CHART
+### 3D MODEL OF THE SUBSYSTEM
 
 ***
 
-![FLOW_CHART_SUB_SYSTEM_1](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/FLOW_CHART_SUB_SYSTEM_1.png)
+***
+### BILL OF MATERIALS
 
 ***
-### 3D MODEL
 
+***
+### ELECTRONIC CIRCUIT DIAGRAMS
+***
 
+***
+### FLOW CHART / SIMULINK MODEL
 
+***
+
+***
 # SUBSYSTEM 2
 ## DRUM
+### 3D MODEL OF THE SUBSYSTEM
 
+***
 
+***
+### BILL OF MATERIALS
 
+***
 
+***
+### ELECTRONIC CIRCUIT DIAGRAMS
+***
 
+***
+### FLOW CHART / SIMULINK MODEL
+
+***
+
+***
 # SUBSYSTEM 3
 ## COLLECTING TRAY
+### 3D MODEL OF THE SUBSYSTEM
 
+***
+
+***
+### BILL OF MATERIALS
+
+***
+
+***
+### ELECTRONIC CIRCUIT DIAGRAMS
+***
+
+***
+### FLOW CHART / SIMULINK MODEL
+
+***
+
+***
