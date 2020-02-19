@@ -1,0 +1,15 @@
+# SUBSYSTEM 1
+## HOPPER
+
+
+
+# SUBSYSTEM 2
+## DRUM
+
+
+
+
+
+# SUBSYSTEM 3
+## COLLECTING TRAY
+
