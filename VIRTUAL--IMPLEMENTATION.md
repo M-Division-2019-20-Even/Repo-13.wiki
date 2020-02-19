@@ -54,7 +54,7 @@
 ***
 ### ELECTRONIC CIRCUIT DIAGRAMS
 ***
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/ckt%20-%203.png)
 ***
 ### FLOW CHART / SIMULINK MODEL
 
