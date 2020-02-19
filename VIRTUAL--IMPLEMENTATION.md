@@ -8,7 +8,7 @@
 ### BILL OF MATERIALS
 
 ***
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/bom%20-%201.png)
 ***
 ### ELECTRONIC CIRCUIT DIAGRAMS
 ***
