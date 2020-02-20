@@ -12,7 +12,7 @@
 ***
 ### ELECTRONIC CIRCUIT DIAGRAMS
 ***
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/SUB_SYSTEM_1_CIRCUIT_DIAGRAM.jpeg)
 ***
 ### FLOW CHART / SIMULINK MODEL
 
