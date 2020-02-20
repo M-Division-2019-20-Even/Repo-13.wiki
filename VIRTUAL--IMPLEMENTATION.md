@@ -3,7 +3,7 @@
 ### 3D MODEL OF THE SUBSYSTEM
 
 ***
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/sub_system_1.jpeg)
 ***
 ### BILL OF MATERIALS
 
