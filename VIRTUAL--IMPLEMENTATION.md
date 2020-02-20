@@ -29,7 +29,7 @@
 ### BILL OF MATERIALS
 
 ***
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/bill_of_materials_sub_system_2.png)
 ***
 ### ELECTRONIC CIRCUIT DIAGRAMS
 ***
