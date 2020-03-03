@@ -66,3 +66,6 @@
 
 # FINAL CIRCUIT
 ![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Final%20ckt.png)
+
+# FINAL FLOW CHART
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Screenshot%20(68).png)
