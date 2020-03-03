@@ -8,7 +8,7 @@
 ### BILL OF MATERIALS
 
 ***
-![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/bill_of_materials_sub_sytem_1.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Screenshot%20(72).png?raw=true)
 ***
 ### ELECTRONIC CIRCUIT DIAGRAMS
 ***
