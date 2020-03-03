@@ -50,7 +50,7 @@
 ### BILL OF MATERIALS
 
 ***
-![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/bom%20-%203.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Screenshot%20(75).png?raw=true)
 ***
 ### ELECTRONIC CIRCUIT DIAGRAMS
 ***
