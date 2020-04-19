@@ -4,8 +4,8 @@ Link to code : https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Fi
 ## TORQUE CALCULATION
  ###  Torque = force * perpendicular distance
 
-  ###   force = 25 kg
-  ###   perpendicular distance = 22.5 cm
+  ###   Force = 25 kg
+  ###   Perpendicular distance = 22.5 cm
   ### Factor of safety = 1.5
   ###      Torque =  22.5 *  25  =    56.25 kg/cm
  
