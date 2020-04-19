@@ -11,4 +11,4 @@ Link to code : https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Fi
  
 
 ###     Torque = 84.325 kg/cm
-###     Adapter of 9 Volt
+###     Adapter of 9 Volt Required
