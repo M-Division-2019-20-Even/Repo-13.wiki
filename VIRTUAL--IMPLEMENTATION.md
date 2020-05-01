@@ -65,7 +65,7 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/assembly_screenshot.png)
 
 # FINAL CIRCUIT
-![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Final%20ckt.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/final%20ckt.png)
 
 # FINAL FLOW CHART
 ![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/final_flowchart.png)
