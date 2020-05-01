@@ -59,7 +59,7 @@
 ### FLOW CHART / SIMULINK MODEL
 
 ***
-![flowchart - 3](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/fc%20-%203.png)
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/flowchat3%20(3).png)
 ***
 # ASSEMBLED  VIRTUAL DESIGN
 ![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/assembly_screenshot.png)
