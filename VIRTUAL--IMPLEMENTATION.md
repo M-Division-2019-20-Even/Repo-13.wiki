@@ -48,7 +48,7 @@
 ![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/3d%20-%203.jpeg)
 ***
 ### BILL OF MATERIALS
-
+![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/bom-3.png)
 ***
 ![](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/Screenshot%20(75).png?raw=true)
 ***
