@@ -33,7 +33,7 @@
 
 ### 2.5.1 Concept 1
 
-![actual ranjita](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/actual_ranjita.jpeg?raw=true)
+
 
 ### 2.5.2 Concept 2
 
@@ -103,4 +103,4 @@
 
 ### 2.6.4 Selected Design
 
-![actual ranjita](https://github.com/M-Division-2019-20-Even/Repo-13/blob/master/actual_ranjita.jpeg?raw=true)
+
